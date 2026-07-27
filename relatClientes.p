@@ -1,7 +1,5 @@
 DEF VAR cArquivo AS CHARACTER NO-UNDO.
-
 cArquivo = "c:\locadora\relatorios\RelatorioClientes.txt".
-
 OUTPUT TO VALUE(cArquivo)
     CONVERT TARGET "ibm850".
 
@@ -11,7 +9,6 @@ PUT UNFORMATTED
     "==============================================================" SKIP(2).
 
 FOR EACH Clientes NO-LOCK:
-
     FIND FIRST Cidades NO-LOCK
         WHERE Cidades.codCidade = Clientes.codCidade
         NO-ERROR.
@@ -26,7 +23,6 @@ FOR EACH Clientes NO-LOCK:
 
     IF CAN-FIND(FIRST Alugueis
                 WHERE Alugueis.codCliente = Clientes.codCliente) THEN DO:
-
         FOR EACH Alugueis NO-LOCK
             WHERE Alugueis.codCliente = Clientes.codCliente:
 
@@ -38,27 +34,26 @@ FOR EACH Clientes NO-LOCK:
 
             PUT UNFORMATTED
                 "--------------------------------------------------------------" SKIP
-                "Item  Filme                      Qtde      Valor" SKIP
+                "Item" AT 1
+                "Filme" AT 7
+                "Qtde" AT 35
+                "Valor" AT 46
+                SKIP
                 "--------------------------------------------------------------" SKIP.
 
             FOR EACH Aluguel_Filmes NO-LOCK
                 WHERE Aluguel_Filmes.codAluguel = Alugueis.codAluguel:
-
                 FIND FIRST Filmes NO-LOCK
                     WHERE Filmes.codFilme = Aluguel_Filmes.codFilme
                     NO-ERROR.
 
                 PUT UNFORMATTED
-                    STRING(Aluguel_Filmes.codItem,"9999") "   "
-                    IF AVAILABLE Filmes
-                    THEN SUBSTRING(Filmes.nomFilme,1,25)
-                    ELSE "Filme nao encontrado     "
-                    "   "
-                    STRING(Aluguel_Filmes.numQuantidade,"999")
-                    "      "
-                    STRING(Aluguel_Filmes.valTotal,"->>>,>>9.99")
+                    Aluguel_Filmes.codItem AT 1 FORMAT "9999"
+                    (IF AVAILABLE Filmes THEN Filmes.nomFilme ELSE "Filme nao encontrado")
+                        AT 7 FORMAT "x(25)"
+                    Aluguel_Filmes.numQuantidade AT 34 FORMAT ">>9"
+                    Aluguel_Filmes.valTotal AT 42 FORMAT "->>>,>>9.99"
                     SKIP.
-
             END.
 
             PUT UNFORMATTED
@@ -66,7 +61,6 @@ FOR EACH Clientes NO-LOCK:
                 "Total do aluguel: "
                 STRING(Alugueis.valAluguel,"->>>,>>9.99")
                 SKIP(2).
-
         END.
     END.
     ELSE DO:
@@ -77,13 +71,9 @@ FOR EACH Clientes NO-LOCK:
 
     PUT UNFORMATTED
         "==============================================================" SKIP(2).
-
 END.
 
 OUTPUT CLOSE.
-
-OUTPUT CLOSE.
-
 OS-COMMAND NO-WAIT VALUE(
     'notepad.exe "' + cArquivo + '"'
 ).

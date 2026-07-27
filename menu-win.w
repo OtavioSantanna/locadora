@@ -118,13 +118,13 @@ DEFINE FRAME DEFAULT-FRAME
      bt-relat-alugueis AT ROW 13.38 COL 81 WIDGET-ID 18
      "Github: https://github.com/OtavioSantanna" VIEW-AS TEXT
           SIZE 52 BY 1.19 AT ROW 21.67 COL 99 WIDGET-ID 28
-     "Video Locadora Progress" VIEW-AS TEXT
-          SIZE 42 BY 1.67 AT ROW 2.19 COL 21 WIDGET-ID 6
+     "E-mail: otavio.santana085@gmail.com" VIEW-AS TEXT
+          SIZE 39 BY 1.19 AT ROW 21.67 COL 59.4 WIDGET-ID 26
      "Feito pro: OTµVIO SANTANA POSSENTI" VIEW-AS TEXT
           SIZE 52 BY 1.19 AT ROW 21.71 COL 3.8 WIDGET-ID 24
           FGCOLOR 12 
-     "E-mail: otavio.santana085@gmail.com" VIEW-AS TEXT
-          SIZE 39 BY 1.19 AT ROW 21.67 COL 59.4 WIDGET-ID 26
+     "Video Locadora Progress" VIEW-AS TEXT
+          SIZE 42 BY 1.67 AT ROW 2.19 COL 21 WIDGET-ID 6
      IMAGE-1 AT ROW 1.48 COL 3 WIDGET-ID 2
      RECT-1 AT ROW 1.24 COL 2 WIDGET-ID 4
     WITH 1 DOWN NO-BOX KEEP-TAB-ORDER OVERLAY 
@@ -264,6 +264,17 @@ END.
 ON CHOOSE OF bt-relat-alugueis IN FRAME DEFAULT-FRAME /* Relatorio de Alugueis */
 DO:
   RUN relatClientes.p.
+END.
+
+/* _UIB-CODE-BLOCK-END */
+&ANALYZE-RESUME
+
+
+&Scoped-define SELF-NAME bt-relat-cli
+&ANALYZE-SUSPEND _UIB-CODE-BLOCK _CONTROL bt-relat-cli C-Win
+ON CHOOSE OF bt-relat-cli IN FRAME DEFAULT-FRAME /* Relatorio de Clientes */
+DO:
+  RUN relatCadCliente.p.
 END.
 
 /* _UIB-CODE-BLOCK-END */

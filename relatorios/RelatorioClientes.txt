@@ -1,53 +1,184 @@
 ==============================================================
-              RELATORIO DE CLIENTES
+               RELATORIO DE ALUGUEIS POR CLIENTE
 ==============================================================
 
 
-Codigo....: 1
-Nome......: Maria Silva Santos
-Endereco..: Rua das Flores, 123
-Cidade....: Joinville
-UF........: SC
-------------------------------------------------------------
-Codigo....: 2
-Nome......: Jo√£o Pedro Oliveira
-Endereco..: Av. Brasil, 456
-Cidade....: Jaragua
-UF........: SC
-------------------------------------------------------------
-Codigo....: 4
-Nome......: Carlos Eduardo Lima
-Endereco..: Rua S√£o Jo√£o, 321
-Cidade....: Blumenau
-UF........: SC
-------------------------------------------------------------
-Codigo....: 5
-Nome......: Fernanda Costa Rocha
-Endereco..: Av. Get√∫lio Vargas, 654
-Cidade....: Jaragua
-UF........: SC
-------------------------------------------------------------
-Codigo....: 6
-Nome......: Joao Tissi
-Endereco..: R. Londrina 277
-Cidade....: Joinville
-UF........: SC
-------------------------------------------------------------
-Codigo....: 7
-Nome......: Otavio
-Endereco..: R. Adolf Guilherme Muller
-Cidade....: Joinville
-UF........: SC
-------------------------------------------------------------
-Codigo....: 9
-Nome......: Cesar
-Endereco..: R. Roma 256
-Cidade....: Blumenau
-UF........: SC
-------------------------------------------------------------
-Codigo....: 16
-Nome......: Bruno Henrique
-Endereco..: Rua Santa Catarina 3560
-Cidade....: Joinville
-UF........: SC
-------------------------------------------------------------
+Cliente.....: 1
+Nome........: Maria Silva Santos
+Endereco....: Rua das Flores, 578
+Cidade......: Joinville
+
+Aluguel....: 10
+Data........: 27/07/2026
+Observacao..: Pago no credito
+
+--------------------------------------------------------------
+Item  Filme                       Qtde       Valor
+--------------------------------------------------------------
+0002  O Senhor dos AnÇis           1           18,90
+--------------------------------------------------------------
+Total do aluguel:       18,90
+
+
+Aluguel....: 11
+Data........: 27/07/2026
+Observacao..: Credito
+
+--------------------------------------------------------------
+Item  Filme                       Qtde       Valor
+--------------------------------------------------------------
+0001  O Senhor dos AnÇis           1           18,90
+0003  Titanic                      1           11,90
+--------------------------------------------------------------
+Total do aluguel:       30,80
+
+
+Aluguel....: 9
+Data........: 27/07/2026
+Observacao..: 
+
+--------------------------------------------------------------
+Item  Filme                       Qtde       Valor
+--------------------------------------------------------------
+0001  Vingadores: Ultimato         2           39,80
+0002  A Origem                     1           14,90
+--------------------------------------------------------------
+Total do aluguel:       54,70
+
+
+Aluguel....: 12
+Data........: 27/07/2026
+Observacao..: Credito
+
+--------------------------------------------------------------
+Item  Filme                       Qtde       Valor
+--------------------------------------------------------------
+0002  O Poderoso Chef∆o            1           11,90
+--------------------------------------------------------------
+Total do aluguel:       11,90
+
+
+==============================================================
+
+
+Cliente.....: 2
+Nome........: Jo∆o Pedro Oliveira
+Endereco....: Av. Brasil, 456
+Cidade......: Jaragua
+
+Nenhum aluguel encontrado.
+
+
+==============================================================
+
+
+Cliente.....: 4
+Nome........: Carlos Eduardo Lima
+Endereco....: Rua S∆o Jo∆o, 321
+Cidade......: Blumenau
+
+Nenhum aluguel encontrado.
+
+
+==============================================================
+
+
+Cliente.....: 5
+Nome........: Fernanda Costa Rocha
+Endereco....: Av. Get£lio Vargas, 654
+Cidade......: Jaragua
+
+Nenhum aluguel encontrado.
+
+
+==============================================================
+
+
+Cliente.....: 6
+Nome........: Joao Tissi
+Endereco....: R. Londrina 277
+Cidade......: Joinville
+
+Nenhum aluguel encontrado.
+
+
+==============================================================
+
+
+Cliente.....: 7
+Nome........: Otavio
+Endereco....: R. Adolf Guilherme Muller
+Cidade......: Joinville
+
+Nenhum aluguel encontrado.
+
+
+==============================================================
+
+
+Cliente.....: 9
+Nome........: Cesar
+Endereco....: R. Roma 576
+Cidade......: Blumenau
+
+Nenhum aluguel encontrado.
+
+
+==============================================================
+
+
+Cliente.....: 17
+Nome........: Carlos Alberto
+Endereco....: R. Celeiros, 255
+Cidade......: Blumenau
+
+Nenhum aluguel encontrado.
+
+
+==============================================================
+
+
+Cliente.....: 19
+Nome........: Marcelo
+Endereco....: Rua Icarai, 99
+Cidade......: Joinville
+
+Nenhum aluguel encontrado.
+
+
+==============================================================
+
+
+Cliente.....: 20
+Nome........: Roberta
+Endereco....: Rua S∆o Paulo 321
+Cidade......: Joinville
+
+Nenhum aluguel encontrado.
+
+
+==============================================================
+
+
+Cliente.....: 22
+Nome........: Marcela
+Endereco....: Rua Lontra 22
+Cidade......: Joinville
+
+Nenhum aluguel encontrado.
+
+
+==============================================================
+
+
+Cliente.....: 23
+Nome........: Igor
+Endereco....: Rua Guarulhos
+Cidade......: Jaragua
+
+Nenhum aluguel encontrado.
+
+
+==============================================================
+
+

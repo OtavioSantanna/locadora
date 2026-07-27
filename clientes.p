@@ -101,7 +101,7 @@ ON 'choose':U OF bt-canc DO:
 END.
 
 ON 'choose':U OF bt-relat DO:
-    RUN relatClientes.p.
+    RUN relatCadCliente.p.
 END.
 
 ON 'choose':U OF bt-exportar DO:

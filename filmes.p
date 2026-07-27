@@ -107,7 +107,7 @@ END.
 ON 'choose':U OF bt-trailer DO:
     IF Filmes.TrailerLink:SCREEN-VALUE IN FRAME f-filme <> "" AND
        Filmes.TrailerLink:SCREEN-VALUE IN FRAME f-filme <> ? THEN DO:
-        OS-COMMAND NO-WAIT VALUE("start chrome.exe " + Filmes.TrailerLink:SCREEN-VALUE IN FRAME f-filme).
+        OS-COMMAND NO-WAIT VALUE("start " + Filmes.TrailerLink:SCREEN-VALUE IN FRAME f-filme).
     END.
 END.
 
