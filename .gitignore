@@ -1,0 +1,24 @@
+# Compilados Progress
+*.r
+
+# Metadados do PDSOE/Eclipse
+.settings/
+bin/
+
+# Saídas geradas
+relatorios/*.json
+relatorios/*.csv
+
+# Arquivos temporários do Progress
+*.tmp
+*.lg
+protrace.*
+procore.*
+
+# Banco de dados
+*.db
+*.b1
+*.d1
+*.bi
+*.lic
+*.lk

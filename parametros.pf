@@ -1,0 +1,9 @@
+-db c:\dados\videoloc.db -1
+-tok 1600
+-s 300 -E -d dmy
+-Mm 4096
+-cpstream ibm850
+-cpterm iso8859-1
+-inp 32000 -mmax 6000
+-h 800
+-T c:\tmp

@@ -1,0 +1,7 @@
+-E
+-d dmy
+-cpstream ibm850
+-T c:\tmp
+-db c:\dados\videoloc.db -1
+-p _desk.p
+-PROPATH c:\locadora\telas,c:\locadora

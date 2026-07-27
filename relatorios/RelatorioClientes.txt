@@ -1,0 +1,53 @@
+==============================================================
+              RELATORIO DE CLIENTES
+==============================================================
+
+
+Codigo....: 1
+Nome......: Maria Silva Santos
+Endereco..: Rua das Flores, 123
+Cidade....: Joinville
+UF........: SC
+------------------------------------------------------------
+Codigo....: 2
+Nome......: João Pedro Oliveira
+Endereco..: Av. Brasil, 456
+Cidade....: Jaragua
+UF........: SC
+------------------------------------------------------------
+Codigo....: 4
+Nome......: Carlos Eduardo Lima
+Endereco..: Rua São João, 321
+Cidade....: Blumenau
+UF........: SC
+------------------------------------------------------------
+Codigo....: 5
+Nome......: Fernanda Costa Rocha
+Endereco..: Av. Getúlio Vargas, 654
+Cidade....: Jaragua
+UF........: SC
+------------------------------------------------------------
+Codigo....: 6
+Nome......: Joao Tissi
+Endereco..: R. Londrina 277
+Cidade....: Joinville
+UF........: SC
+------------------------------------------------------------
+Codigo....: 7
+Nome......: Otavio
+Endereco..: R. Adolf Guilherme Muller
+Cidade....: Joinville
+UF........: SC
+------------------------------------------------------------
+Codigo....: 9
+Nome......: Cesar
+Endereco..: R. Roma 256
+Cidade....: Blumenau
+UF........: SC
+------------------------------------------------------------
+Codigo....: 16
+Nome......: Bruno Henrique
+Endereco..: Rua Santa Catarina 3560
+Cidade....: Joinville
+UF........: SC
+------------------------------------------------------------
