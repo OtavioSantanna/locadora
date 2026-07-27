@@ -4,11 +4,21 @@ Sistema de controle para uma vídeo locadora, desenvolvido em **Progress OpenEdg
 
 ---
 
-## 📺 Vídeo Demonstrativo
+## 🎥 Demonstração do Projeto
 
-> **[Assista ao vídeo demonstrativo aqui](https://www.youtube.com/watch?v=7xqVrWCZFc8)**
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=7xqVrWCZFc8" target="_blank">
+    <img
+      src="https://img.youtube.com/vi/7xqVrWCZFc8/maxresdefault.jpg"
+      alt="Vídeo demonstrativo do projeto"
+      width="800"
+    />
+  </a>
+</p>
 
-[![Assista ao vídeo](https://img.youtube.com/vi/7xqVrWCZFc8/0.jpg)](https://www.youtube.com/watch?v=7xqVrWCZFc8)
+<p align="center">
+  <strong>▶️ Clique na imagem para assistir ao vídeo demonstrativo no YouTube.</strong>
+</p>
 
 ---
 
@@ -23,6 +33,18 @@ O sistema permite:
 - Eliminação em cascata dos itens de um aluguel ao eliminar o aluguel
 - Exportação de dados em **JSON** e **CSV**
 - Relatórios de dados cadastrais de clientes e de aluguéis por cliente
+
+---
+## 📁 Estrutura de Pastas
+
+```
+C:\locadora\
+├── 1 - menu.bat          → Executável principal do sistema (Rode este .bat para iniciar).
+├── Arquivos .p/.w        → Códigos gerais do sistema
+├── parametros.pf         → Arquivo de configuração de sessão do Progress
+├── dados\videoloc.df     → Estrutura do banco de dados
+└── relatorios\           → Pasta onde os relatórios gerados são salvos
+```
 
 ---
 
