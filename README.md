@@ -6,9 +6,9 @@ Sistema de controle para uma vídeo locadora, desenvolvido em **Progress OpenEdg
 
 ## 📺 Vídeo Demonstrativo
 
-> **[Assista ao vídeo demonstrativo aqui]([COLE_O_LINK_DO_YOUTUBE_AQUI](https://youtu.be/7xqVrWCZFc8))**
+> **[Assista ao vídeo demonstrativo aqui](https://www.youtube.com/watch?v=7xqVrWCZFc8)**
 
-[![Assista ao vídeo](https://img.youtube.com/vi/COLE_O_ID_DO_VIDEO_AQUI/0.jpg)]([COLE_O_LINK_DO_YOUTUBE_AQUI](https://youtu.be/7xqVrWCZFc8))
+[![Assista ao vídeo](https://img.youtube.com/vi/7xqVrWCZFc8/0.jpg)](https://www.youtube.com/watch?v=7xqVrWCZFc8)
 
 ---
 
